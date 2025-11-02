@@ -41,8 +41,6 @@ The generated files are automatically saved in the `data/` folder:
 
 Screenshots Instructions
 
-To make the README complete and visible on GitHub, create a folder named `screenshots/` in the project root
-and add the following images (you can take them directly from your IntelliJ console and Excel view):
 
 
 **console_output.png** — Screenshot of program execution in IntelliJ showing SCC, DAG, and paths.  
