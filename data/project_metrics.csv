@@ -1,0 +1,7 @@
+stage,V,E,time_ms,dfs_visits,dfs_edges,kahn_pushes,kahn_pops,relax_short,relax_long
+read,7,7,11,0,0,0,0,0,0
+scc,7,7,1,7,7,0,0,0,0
+condense,5,4,0,0,0,0,0,0,0
+topo,5,4,0,0,0,5,5,0,0
+shortest,5,4,1,0,0,0,0,4,0
+longest,5,4,1,0,0,0,0,0,4
