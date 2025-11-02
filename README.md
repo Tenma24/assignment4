@@ -42,7 +42,6 @@ The generated files are automatically saved in the `data/` folder:
 Screenshots Instructions
 
 
-
 **console_output.png** — Screenshot of program execution in IntelliJ showing SCC, DAG, and paths.  
 → Take a screenshot of the console area where you see:
 “SCC count = ..., groups = [...], DAG: V=?, E=?, Topo: [...], Shortest..., Longest...”
